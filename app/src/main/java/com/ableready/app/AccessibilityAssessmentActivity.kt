@@ -1,6 +1,7 @@
 package com.ableready.app
 
 import android.content.Context
+import android.content.Intent
 import android.os.Bundle
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
@@ -35,6 +36,7 @@ class AccessibilityAssessmentActivity : AppCompatActivity() {
                 .putString(KEY_NOTES, binding.etAssessmentNotes.text?.toString()?.trim().orEmpty())
                 .apply()
             Toast.makeText(this, getString(R.string.assessment_saved), Toast.LENGTH_SHORT).show()
+            startActivity(Intent(this, EmergencyPlanActivity::class.java))
         }
     }
 
