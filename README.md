@@ -53,6 +53,11 @@ AbleReady is an Android application built in Kotlin for inclusive disaster manag
 - Added `ShelterProvider` listing accessible emergency shelters with address, accessibility features, and available facilities.
 - Added `SheltersActivity` (`activity_shelters.xml`) and linked it from `DashboardActivity`.
 
+### Prompt 13 — Emergency Contacts Management
+- Added `EmergencyContactsActivity` (`activity_emergency_contacts.xml`) to add, view, and remove trusted emergency contacts, persisted via `SharedPreferences`.
+- Linked `EmergencyContactsActivity` from `DashboardActivity`.
+
+
 
 
 
