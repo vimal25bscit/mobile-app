@@ -60,4 +60,7 @@
     <string name="open_evacuation">Evacuation Instructions</string>
     <string name="evacuation_title">Evacuation Instructions</string>
     <string name="evacuation_subtitle">Follow these step-by-step instructions during an emergency</string>
+    <string name="open_shelters">Emergency Shelters &amp; Facilities</string>
+    <string name="shelters_title">Emergency Shelters &amp; Facilities</string>
+    <string name="shelters_subtitle">Accessible shelters and available support facilities nearby</string>
 </resources>
