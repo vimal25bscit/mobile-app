@@ -73,6 +73,11 @@ AbleReady is an Android application built in Kotlin for inclusive disaster manag
 - Added `DisabilitySafetyProvider` with tailored emergency guidance for Mobility, Deaf/Hard of Hearing, Blind/Low Vision, Cognitive/Sensory, and Power-Dependent Medical needs.
 - Added `DisabilitySafetyActivity` (`activity_disability_safety.xml`) and linked it from `DashboardActivity`.
 
+### Prompt 18 — Emergency Communication Support
+- Added `CommunicationSupportActivity` (`activity_communication_support.xml`) with large-text display, quick-tap emergency phrases, custom message input, and `TextToSpeech` playback.
+- Linked `CommunicationSupportActivity` from `DashboardActivity`.
+
+
 
 
 
