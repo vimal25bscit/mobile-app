@@ -61,6 +61,11 @@ AbleReady is an Android application built in Kotlin for inclusive disaster manag
 - Added `MedicalDetailsActivity` (`activity_medical_details.xml`) to save allergies, medical conditions, current medications, and primary doctor contact via `SharedPreferences`.
 - Linked `MedicalDetailsActivity` from `DashboardActivity`.
 
+### Prompt 15 — Medicine List & Expiry Tracking
+- Added `MedicineListActivity` (`activity_medicine_list.xml`) to add, view, and remove emergency medications with automatic expiry status (`EXPIRED`, `Expiring soon`, or `Valid`).
+- Linked `MedicineListActivity` from `DashboardActivity`.
+
+
 
 
 
