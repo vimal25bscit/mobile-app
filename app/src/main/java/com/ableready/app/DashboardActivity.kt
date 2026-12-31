@@ -69,6 +69,9 @@ class DashboardActivity : AppCompatActivity() {
         binding.btnOpenReminders.setOnClickListener {
             startActivity(Intent(this, RemindersActivity::class.java))
         }
+        binding.btnOpenPersonalizedEvac.setOnClickListener {
+            startActivity(Intent(this, PersonalizedEvacuationActivity::class.java))
+        }
     }
 
     override fun onResume() {
