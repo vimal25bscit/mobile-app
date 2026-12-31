@@ -36,6 +36,9 @@ class DashboardActivity : AppCompatActivity() {
         binding.btnOpenEvacuation.setOnClickListener {
             startActivity(Intent(this, EvacuationActivity::class.java))
         }
+        binding.btnOpenShelters.setOnClickListener {
+            startActivity(Intent(this, SheltersActivity::class.java))
+        }
     }
 
     override fun onResume() {
