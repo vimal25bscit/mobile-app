@@ -50,4 +50,7 @@
     <string name="open_guides">Disaster Safety Guides</string>
     <string name="guides_title">Disaster Safety Guides</string>
     <string name="guides_subtitle">Preparedness &amp; response tips for floods, earthquakes, cyclones, and fires</string>
+    <string name="open_guidelines">Prevention &amp; Safety Guidelines</string>
+    <string name="guidelines_title">Prevention &amp; Safety Guidelines</string>
+    <string name="guidelines_subtitle">Essential steps to stay prepared before an emergency</string>
 </resources>
