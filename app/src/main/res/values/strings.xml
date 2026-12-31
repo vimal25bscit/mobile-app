@@ -53,4 +53,8 @@
     <string name="open_guidelines">Prevention &amp; Safety Guidelines</string>
     <string name="guidelines_title">Prevention &amp; Safety Guidelines</string>
     <string name="guidelines_subtitle">Essential steps to stay prepared before an emergency</string>
+    <string name="open_checklist">Preparedness Checklist</string>
+    <string name="checklist_title">Preparedness Checklist</string>
+    <string name="checklist_subtitle">Check off items as you prepare your emergency kit</string>
+    <string name="reset_checklist">Reset Checklist</string>
 </resources>
