@@ -49,6 +49,11 @@ AbleReady is an Android application built in Kotlin for inclusive disaster manag
 - Added `EvacuationStepsProvider` with 6 numbered, inclusive evacuation steps.
 - Added `EvacuationActivity` (`activity_evacuation.xml`) and linked it from `DashboardActivity`.
 
+### Prompt 12 — Emergency Shelters & Facilities
+- Added `ShelterProvider` listing accessible emergency shelters with address, accessibility features, and available facilities.
+- Added `SheltersActivity` (`activity_shelters.xml`) and linked it from `DashboardActivity`.
+
+
 
 
 
