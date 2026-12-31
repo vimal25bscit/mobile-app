@@ -57,6 +57,9 @@ class DashboardActivity : AppCompatActivity() {
         binding.btnOpenCommunication.setOnClickListener {
             startActivity(Intent(this, CommunicationSupportActivity::class.java))
         }
+        binding.btnOpenCaregiver.setOnClickListener {
+            startActivity(Intent(this, CaregiverActivity::class.java))
+        }
     }
 
     override fun onResume() {
