@@ -19,6 +19,8 @@ jobs:
         with:
           flutter-version: '3.24.0'
           channel: 'stable'
+      - name: Configure Flutter JDK
+        run: flutter config --jdk-dir="$JAVA_HOME"
       - name: Generate Android runner if missing
         run: flutter create --org com.ableready --project-name ableready --platforms=android .
       - run: flutter pub get
