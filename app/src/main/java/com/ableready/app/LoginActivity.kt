@@ -23,6 +23,8 @@ class LoginActivity : AppCompatActivity() {
                 return@setOnClickListener
             }
             Toast.makeText(this, getString(R.string.login_success), Toast.LENGTH_SHORT).show()
+            startActivity(Intent(this, DashboardActivity::class.java))
+            finish()
         }
 
         binding.tvGoToRegister.setOnClickListener {

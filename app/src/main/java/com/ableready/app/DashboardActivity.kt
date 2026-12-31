@@ -1,0 +1,50 @@
+package com.ableready.app
+
+import android.content.Context
+import android.content.Intent
+import android.os.Bundle
+import androidx.appcompat.app.AppCompatActivity
+import com.ableready.app.databinding.ActivityDashboardBinding
+
+class DashboardActivity : AppCompatActivity() {
+
+    private lateinit var binding: ActivityDashboardBinding
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        binding = ActivityDashboardBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+
+        binding.btnOpenProfile.setOnClickListener {
+            startActivity(Intent(this, ProfileActivity::class.java))
+        }
+        binding.btnOpenAssessment.setOnClickListener {
+            startActivity(Intent(this, AccessibilityAssessmentActivity::class.java))
+        }
+        binding.btnOpenPlan.setOnClickListener {
+            startActivity(Intent(this, EmergencyPlanActivity::class.java))
+        }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        updatePreparednessProgress()
+    }
+
+    private fun updatePreparednessProgress() {
+        val profilePrefs = getSharedPreferences("ableready_profile", Context.MODE_PRIVATE)
+        val assessPrefs = getSharedPreferences("ableready_accessibility_assessment", Context.MODE_PRIVATE)
+
+        val hasProfile = !profilePrefs.getString("name", "").isNullOrBlank()
+        val hasPhone = !profilePrefs.getString("phone", "").isNullOrBlank()
+        val hasAssessment = assessPrefs.contains("mobility") || assessPrefs.contains("communication")
+
+        var percent = 20
+        if (hasProfile) percent += 30
+        if (hasPhone) percent += 20
+        if (hasAssessment) percent += 30
+
+        binding.progressPreparedness.progress = percent
+        binding.tvProgressPercent.text = "$percent% complete"
+    }
+}
