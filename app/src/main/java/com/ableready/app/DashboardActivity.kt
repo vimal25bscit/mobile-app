@@ -30,6 +30,9 @@ class DashboardActivity : AppCompatActivity() {
         binding.btnOpenGuidelines.setOnClickListener {
             startActivity(Intent(this, SafetyGuidelinesActivity::class.java))
         }
+        binding.btnOpenChecklist.setOnClickListener {
+            startActivity(Intent(this, ChecklistActivity::class.java))
+        }
     }
 
     override fun onResume() {

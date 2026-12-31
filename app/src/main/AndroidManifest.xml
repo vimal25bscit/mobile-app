@@ -7,6 +7,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.AbleReady">
         <activity
+            android:name=".ChecklistActivity"
+            android:exported="false" />
+        <activity
             android:name=".SafetyGuidelinesActivity"
             android:exported="false" />
         <activity
