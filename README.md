@@ -45,6 +45,11 @@ AbleReady is an Android application built in Kotlin for inclusive disaster manag
 - Added `ChecklistActivity` (`activity_checklist.xml`) with interactive checkboxes, live progress bar, `SharedPreferences` persistence, and a reset button.
 - Linked `ChecklistActivity` from `DashboardActivity`.
 
+### Prompt 11 — Step-by-Step Emergency Evacuation Instructions
+- Added `EvacuationStepsProvider` with 6 numbered, inclusive evacuation steps.
+- Added `EvacuationActivity` (`activity_evacuation.xml`) and linked it from `DashboardActivity`.
+
+
 
 
 
