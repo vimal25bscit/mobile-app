@@ -7,6 +7,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.AbleReady">
         <activity
+            android:name=".QuizActivity"
+            android:exported="false" />
+        <activity
             android:name=".SafetyTipsActivity"
             android:exported="false" />
         <activity

@@ -63,6 +63,9 @@ class DashboardActivity : AppCompatActivity() {
         binding.btnOpenSafetyTips.setOnClickListener {
             startActivity(Intent(this, SafetyTipsActivity::class.java))
         }
+        binding.btnOpenQuiz.setOnClickListener {
+            startActivity(Intent(this, QuizActivity::class.java))
+        }
     }
 
     override fun onResume() {
