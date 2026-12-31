@@ -89,4 +89,7 @@
     <string name="open_supplies">Emergency Supplies Checklist</string>
     <string name="supplies_title">Emergency Supplies Checklist</string>
     <string name="supplies_subtitle">Verify essential disaster supplies for your household</string>
+    <string name="open_disability_safety">Disability Safety Guidance</string>
+    <string name="disability_safety_title">Disability Safety Guidance</string>
+    <string name="disability_safety_subtitle">Inclusive emergency tips tailored for people with disabilities</string>
 </resources>
