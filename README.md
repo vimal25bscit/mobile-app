@@ -65,6 +65,11 @@ AbleReady is an Android application built in Kotlin for inclusive disaster manag
 - Added `MedicineListActivity` (`activity_medicine_list.xml`) to add, view, and remove emergency medications with automatic expiry status (`EXPIRED`, `Expiring soon`, or `Valid`).
 - Linked `MedicineListActivity` from `DashboardActivity`.
 
+### Prompt 16 — Emergency Supplies Checklist
+- Added `SuppliesChecklistActivity` (`activity_supplies_checklist.xml`) with interactive supply checkboxes, live progress bar, `SharedPreferences` persistence, and reset support.
+- Linked `SuppliesChecklistActivity` from `DashboardActivity`.
+
+
 
 
 
