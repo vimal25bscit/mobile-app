@@ -40,4 +40,11 @@
     <string name="plan_title">Personal Emergency Plan</string>
     <string name="plan_subtitle">Generated from your profile and accessibility assessment</string>
     <string name="back_to_assessment">Edit Assessment</string>
+    <string name="dashboard_title">AbleReady Dashboard</string>
+    <string name="preparedness_progress">Preparedness Progress</string>
+    <string name="emergency_info_title">Emergency Information</string>
+    <string name="emergency_info_body">Emergency Services: 911 / 112\nKeep your profile and accessibility assessment updated so responders have accurate details.</string>
+    <string name="open_profile">User Profile</string>
+    <string name="open_assessment">Accessibility Assessment</string>
+    <string name="open_plan">View Emergency Plan</string>
 </resources>
