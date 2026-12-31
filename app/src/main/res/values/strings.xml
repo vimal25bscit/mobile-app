@@ -70,4 +70,13 @@
     <string name="contact_relation_hint">Relationship (e.g. Caregiver, Family)</string>
     <string name="add_contact">Add Contact</string>
     <string name="remove_contact">Remove</string>
+    <string name="open_medical">Medical Details &amp; Allergies</string>
+    <string name="medical_title">Medical Details &amp; Allergies</string>
+    <string name="medical_subtitle">Save critical medical information for emergency responders</string>
+    <string name="allergies_hint">Known Allergies (e.g. Penicillin, Peanuts)</string>
+    <string name="conditions_hint">Medical Conditions (e.g. Asthma, Diabetes)</string>
+    <string name="medications_hint">Current Medications &amp; Dosages</string>
+    <string name="doctor_contact_hint">Primary Doctor Name &amp; Phone</string>
+    <string name="save_medical">Save Medical Details</string>
+    <string name="medical_saved">Medical details saved</string>
 </resources>
