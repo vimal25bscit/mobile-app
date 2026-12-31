@@ -105,4 +105,7 @@
     <string name="caregiver_instructions_hint">Assistance Instructions (transfer, meds, etc.)</string>
     <string name="save_caregiver">Save Caregiver Details</string>
     <string name="caregiver_saved">Caregiver details saved</string>
+    <string name="open_safety_tips">Disaster Safety Tips</string>
+    <string name="safety_tips_title">Disaster Safety Tips</string>
+    <string name="safety_tips_subtitle">Quick before, during, and after safety tips</string>
 </resources>
