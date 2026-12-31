@@ -101,6 +101,11 @@ AbleReady is an Android application built in Kotlin for inclusive disaster manag
 - Added `EmergencyPlanPdfExporter` using Android `PdfDocument` and `MediaStore.Downloads` to save `AbleReady_Emergency_Plan.pdf`.
 - Added **Download as PDF** button to `EmergencyPlanActivity`.
 
+### Prompt 25 — Integration, Tests & APK Build
+- Added unit tests in `AbleReadyUnitTest.kt` covering disaster guides, quiz questions, evacuation steps, shelters, and disability safety guidance.
+- Added GitHub Actions workflow (`.github/workflows/android.yml`) to run `testDebugUnitTest`, build `app-debug.apk`, and upload it as an artifact.
+
+
 
 
 
