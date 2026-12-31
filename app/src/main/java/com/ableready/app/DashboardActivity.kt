@@ -2,8 +2,10 @@ package com.ableready.app
 
 import android.content.Context
 import android.content.Intent
+import android.content.res.Configuration
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
+import androidx.appcompat.app.AppCompatDelegate
 import com.ableready.app.databinding.ActivityDashboardBinding
 
 class DashboardActivity : AppCompatActivity() {
@@ -15,6 +17,12 @@ class DashboardActivity : AppCompatActivity() {
         binding = ActivityDashboardBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
+        binding.btnToggleTheme.setOnClickListener {
+            val isNight = (resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) == Configuration.UI_MODE_NIGHT_YES
+            AppCompatDelegate.setDefaultNightMode(
+                if (isNight) AppCompatDelegate.MODE_NIGHT_NO else AppCompatDelegate.MODE_NIGHT_YES
+            )
+        }
         binding.btnOpenProfile.setOnClickListener {
             startActivity(Intent(this, ProfileActivity::class.java))
         }

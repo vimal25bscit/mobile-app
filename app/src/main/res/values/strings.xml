@@ -125,4 +125,5 @@
     <string name="download_pdf">Download as PDF</string>
     <string name="pdf_saved">Emergency plan saved to Downloads as PDF</string>
     <string name="pdf_failed">Could not save PDF</string>
+    <string name="toggle_theme">Switch Light / Dark Mode</string>
 </resources>
