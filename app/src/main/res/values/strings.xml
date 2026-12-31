@@ -57,4 +57,7 @@
     <string name="checklist_title">Preparedness Checklist</string>
     <string name="checklist_subtitle">Check off items as you prepare your emergency kit</string>
     <string name="reset_checklist">Reset Checklist</string>
+    <string name="open_evacuation">Evacuation Instructions</string>
+    <string name="evacuation_title">Evacuation Instructions</string>
+    <string name="evacuation_subtitle">Follow these step-by-step instructions during an emergency</string>
 </resources>
