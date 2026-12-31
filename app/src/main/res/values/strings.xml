@@ -122,4 +122,7 @@
     <string name="open_personalized_evac">Personalized Evacuation Checklist</string>
     <string name="personalized_evac_title">Personalized Evacuation</string>
     <string name="personalized_evac_subtitle">Tailored evacuation checklist based on your profile and needs</string>
+    <string name="download_pdf">Download as PDF</string>
+    <string name="pdf_saved">Emergency plan saved to Downloads as PDF</string>
+    <string name="pdf_failed">Could not save PDF</string>
 </resources>
