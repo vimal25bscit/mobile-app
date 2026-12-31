@@ -27,6 +27,9 @@ class DashboardActivity : AppCompatActivity() {
         binding.btnOpenGuides.setOnClickListener {
             startActivity(Intent(this, DisasterGuidesActivity::class.java))
         }
+        binding.btnOpenGuidelines.setOnClickListener {
+            startActivity(Intent(this, SafetyGuidelinesActivity::class.java))
+        }
     }
 
     override fun onResume() {
