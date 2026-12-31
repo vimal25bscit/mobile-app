@@ -119,4 +119,7 @@
     <string name="reminder_title_hint">Reminder Title (e.g. Check Go-Bag)</string>
     <string name="reminder_date_hint">Due Date / Frequency (e.g. Monthly)</string>
     <string name="add_reminder">Add Reminder</string>
+    <string name="open_personalized_evac">Personalized Evacuation Checklist</string>
+    <string name="personalized_evac_title">Personalized Evacuation</string>
+    <string name="personalized_evac_subtitle">Tailored evacuation checklist based on your profile and needs</string>
 </resources>
