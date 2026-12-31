@@ -33,6 +33,9 @@ class DashboardActivity : AppCompatActivity() {
         binding.btnOpenChecklist.setOnClickListener {
             startActivity(Intent(this, ChecklistActivity::class.java))
         }
+        binding.btnOpenEvacuation.setOnClickListener {
+            startActivity(Intent(this, EvacuationActivity::class.java))
+        }
     }
 
     override fun onResume() {
