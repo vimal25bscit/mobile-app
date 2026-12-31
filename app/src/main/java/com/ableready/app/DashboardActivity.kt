@@ -66,6 +66,9 @@ class DashboardActivity : AppCompatActivity() {
         binding.btnOpenQuiz.setOnClickListener {
             startActivity(Intent(this, QuizActivity::class.java))
         }
+        binding.btnOpenReminders.setOnClickListener {
+            startActivity(Intent(this, RemindersActivity::class.java))
+        }
     }
 
     override fun onResume() {
