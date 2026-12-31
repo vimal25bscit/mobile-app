@@ -26,4 +26,15 @@
     <string name="accessibility_notes_hint">Accessibility / Medical Notes</string>
     <string name="save_profile">Save Profile</string>
     <string name="profile_saved">Profile saved</string>
+    <string name="assessment_title">Accessibility Needs Assessment</string>
+    <string name="assessment_subtitle">Select any emergency assistance or accessibility needs</string>
+    <string name="need_mobility">Mobility assistance (wheelchair, walker, or lift)</string>
+    <string name="need_hearing">Hearing assistance (visual/vibration alerts, sign language)</string>
+    <string name="need_vision">Vision assistance (screen reader, large print, guide)</string>
+    <string name="need_medical_device">Power-dependent medical device (oxygen, CPAP, etc.)</string>
+    <string name="need_medication">Critical daily medication required</string>
+    <string name="communication_pref_hint">Preferred Emergency Communication Method</string>
+    <string name="assessment_notes_hint">Additional Emergency Support Notes</string>
+    <string name="submit_assessment">Save Assessment</string>
+    <string name="assessment_saved">Accessibility assessment saved</string>
 </resources>
