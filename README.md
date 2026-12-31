@@ -37,6 +37,11 @@ AbleReady is an Android application built in Kotlin for inclusive disaster manag
 - Added `DisasterGuideProvider` with inclusive preparedness and response guidance for **Floods**, **Earthquakes**, **Cyclones**, and **Fires**.
 - Added `DisasterGuidesActivity` (`activity_disaster_guides.xml`) and linked it from `DashboardActivity`.
 
+### Prompt 9 — Prevention & Safety Guidelines
+- Added `SafetyGuidelinesProvider` covering Home & Exit Readiness, 72-Hour Emergency Go-Bag, Communication & Alerts, and Medical & Power Backup.
+- Added `SafetyGuidelinesActivity` (`activity_safety_guidelines.xml`) and linked it from `DashboardActivity`.
+
+
 
 
 
