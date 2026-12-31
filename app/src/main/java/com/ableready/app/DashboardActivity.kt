@@ -24,6 +24,9 @@ class DashboardActivity : AppCompatActivity() {
         binding.btnOpenPlan.setOnClickListener {
             startActivity(Intent(this, EmergencyPlanActivity::class.java))
         }
+        binding.btnOpenGuides.setOnClickListener {
+            startActivity(Intent(this, DisasterGuidesActivity::class.java))
+        }
     }
 
     override fun onResume() {

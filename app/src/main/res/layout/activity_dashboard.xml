@@ -143,5 +143,17 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/btnOpenAssessment" />
 
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnOpenGuides"
+            android:layout_width="0dp"
+            android:layout_height="54dp"
+            android:layout_marginTop="12dp"
+            android:text="@string/open_guides"
+            android:textAllCaps="false"
+            app:cornerRadius="12dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btnOpenPlan" />
+
     </androidx.constraintlayout.widget.ConstraintLayout>
 </ScrollView>
