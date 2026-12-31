@@ -93,6 +93,11 @@ AbleReady is an Android application built in Kotlin for inclusive disaster manag
 - Added `RemindersActivity` (`activity_reminders.xml`) with default readiness reminders, custom reminder creation, and `SharedPreferences` persistence.
 - Linked `RemindersActivity` from `DashboardActivity`.
 
+### Prompt 23 — Personalized Evacuation Checklist
+- Added `PersonalizedEvacuationProvider` to dynamically build evacuation items from accessibility, medical, and caregiver preferences.
+- Added `PersonalizedEvacuationActivity` (`activity_personalized_evacuation.xml`) and linked it from `DashboardActivity`.
+
+
 
 
 
