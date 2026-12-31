@@ -60,6 +60,9 @@ class DashboardActivity : AppCompatActivity() {
         binding.btnOpenCaregiver.setOnClickListener {
             startActivity(Intent(this, CaregiverActivity::class.java))
         }
+        binding.btnOpenSafetyTips.setOnClickListener {
+            startActivity(Intent(this, SafetyTipsActivity::class.java))
+        }
     }
 
     override fun onResume() {
