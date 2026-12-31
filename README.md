@@ -105,6 +105,14 @@ AbleReady is an Android application built in Kotlin for inclusive disaster manag
 - Added unit tests in `AbleReadyUnitTest.kt` covering disaster guides, quiz questions, evacuation steps, shelters, and disability safety guidance.
 - Added GitHub Actions workflow (`.github/workflows/android.yml`) to run `testDebugUnitTest`, build `app-debug.apk`, and upload it as an artifact.
 
+## CI/CD Workflow (`.github/workflows/android.yml`)
+Every push to `main` automatically triggers the **Android CI & APK Build** workflow:
+1. Sets up **JDK 17** and **Gradle 8.4**.
+2. Runs unit tests (`gradle testDebugUnitTest`).
+3. Builds the debug APK (`gradle assembleDebug`).
+4. Uploads `AbleReady-debug-apk` (`app/build/outputs/apk/debug/app-debug.apk`) as a downloadable artifact in the GitHub **Actions** tab.
+
+
 
 
 
