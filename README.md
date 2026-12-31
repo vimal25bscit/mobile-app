@@ -89,6 +89,11 @@ AbleReady is an Android application built in Kotlin for inclusive disaster manag
 - Added `QuizProvider` with 5 inclusive disaster preparedness questions.
 - Added `QuizActivity` (`activity_quiz.xml`) with score tracking and restart support, linked from `DashboardActivity`.
 
+### Prompt 22 — Preparedness Reminders
+- Added `RemindersActivity` (`activity_reminders.xml`) with default readiness reminders, custom reminder creation, and `SharedPreferences` persistence.
+- Linked `RemindersActivity` from `DashboardActivity`.
+
+
 
 
 
