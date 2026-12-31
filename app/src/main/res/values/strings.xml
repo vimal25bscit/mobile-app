@@ -92,4 +92,9 @@
     <string name="open_disability_safety">Disability Safety Guidance</string>
     <string name="disability_safety_title">Disability Safety Guidance</string>
     <string name="disability_safety_subtitle">Inclusive emergency tips tailored for people with disabilities</string>
+    <string name="open_communication">Emergency Communication Support</string>
+    <string name="communication_title">Communication Support</string>
+    <string name="communication_subtitle">Tap a phrase or type a message to display or speak aloud</string>
+    <string name="custom_message_hint">Type a custom emergency message</string>
+    <string name="speak_message">Speak Aloud</string>
 </resources>
