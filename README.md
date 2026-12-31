@@ -97,6 +97,11 @@ AbleReady is an Android application built in Kotlin for inclusive disaster manag
 - Added `PersonalizedEvacuationProvider` to dynamically build evacuation items from accessibility, medical, and caregiver preferences.
 - Added `PersonalizedEvacuationActivity` (`activity_personalized_evacuation.xml`) and linked it from `DashboardActivity`.
 
+### Prompt 24 — Export Personal Emergency Plan as PDF
+- Added `EmergencyPlanPdfExporter` using Android `PdfDocument` and `MediaStore.Downloads` to save `AbleReady_Emergency_Plan.pdf`.
+- Added **Download as PDF** button to `EmergencyPlanActivity`.
+
+
 
 
 
