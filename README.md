@@ -81,6 +81,11 @@ AbleReady is an Android application built in Kotlin for inclusive disaster manag
 - Added `CaregiverActivity` (`activity_caregiver.xml`) to save primary caregiver name, phone, availability schedule, and assistance instructions via `SharedPreferences`.
 - Linked `CaregiverActivity` from `DashboardActivity`.
 
+### Prompt 20 — Disaster Safety Tips
+- Added `SafetyTipsProvider` with Before, During, and After disaster safety tips.
+- Added `SafetyTipsActivity` (`activity_safety_tips.xml`) and linked it from `DashboardActivity`.
+
+
 
 
 
