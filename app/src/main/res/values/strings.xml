@@ -113,4 +113,10 @@
     <string name="quiz_subtitle">Test your emergency preparedness knowledge</string>
     <string name="quiz_next">Next Question</string>
     <string name="quiz_restart">Restart Quiz</string>
+    <string name="open_reminders">Preparedness Reminders</string>
+    <string name="reminders_title">Preparedness Reminders</string>
+    <string name="reminders_subtitle">Schedule and track recurring emergency readiness tasks</string>
+    <string name="reminder_title_hint">Reminder Title (e.g. Check Go-Bag)</string>
+    <string name="reminder_date_hint">Due Date / Frequency (e.g. Monthly)</string>
+    <string name="add_reminder">Add Reminder</string>
 </resources>
