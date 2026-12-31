@@ -57,6 +57,11 @@ AbleReady is an Android application built in Kotlin for inclusive disaster manag
 - Added `EmergencyContactsActivity` (`activity_emergency_contacts.xml`) to add, view, and remove trusted emergency contacts, persisted via `SharedPreferences`.
 - Linked `EmergencyContactsActivity` from `DashboardActivity`.
 
+### Prompt 14 — Medical Details & Allergies
+- Added `MedicalDetailsActivity` (`activity_medical_details.xml`) to save allergies, medical conditions, current medications, and primary doctor contact via `SharedPreferences`.
+- Linked `MedicalDetailsActivity` from `DashboardActivity`.
+
+
 
 
 
