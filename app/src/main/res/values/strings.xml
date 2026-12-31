@@ -86,4 +86,7 @@
     <string name="medicine_dosage_hint">Dosage (e.g. 500mg, 1 tablet)</string>
     <string name="medicine_expiry_hint">Expiry Date (YYYY-MM-DD)</string>
     <string name="add_medicine">Add Medicine</string>
+    <string name="open_supplies">Emergency Supplies Checklist</string>
+    <string name="supplies_title">Emergency Supplies Checklist</string>
+    <string name="supplies_subtitle">Verify essential disaster supplies for your household</string>
 </resources>
