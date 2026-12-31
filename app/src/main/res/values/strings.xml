@@ -37,4 +37,7 @@
     <string name="assessment_notes_hint">Additional Emergency Support Notes</string>
     <string name="submit_assessment">Save Assessment</string>
     <string name="assessment_saved">Accessibility assessment saved</string>
+    <string name="plan_title">Personal Emergency Plan</string>
+    <string name="plan_subtitle">Generated from your profile and accessibility assessment</string>
+    <string name="back_to_assessment">Edit Assessment</string>
 </resources>
