@@ -2,4 +2,6 @@
     <string name="app_name">AbleReady</string>
     <string name="welcome_title">AbleReady</string>
     <string name="welcome_subtitle">Inclusive Disaster Management &amp; Emergency Preparedness</string>
+    <string name="get_started">Get Started</string>
+    <string name="logo_description">AbleReady application logo</string>
 </resources>
