@@ -54,6 +54,9 @@ class DashboardActivity : AppCompatActivity() {
         binding.btnOpenDisabilitySafety.setOnClickListener {
             startActivity(Intent(this, DisabilitySafetyActivity::class.java))
         }
+        binding.btnOpenCommunication.setOnClickListener {
+            startActivity(Intent(this, CommunicationSupportActivity::class.java))
+        }
     }
 
     override fun onResume() {
