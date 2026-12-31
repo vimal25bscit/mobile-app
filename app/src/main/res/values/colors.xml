@@ -1,0 +1,8 @@
+<resources>
+    <color name="primary_blue">#1565C0</color>
+    <color name="primary_dark">#003C8F</color>
+    <color name="accent_amber">#FFB300</color>
+    <color name="surface_background">#F8FAFC</color>
+    <color name="primary_text">#1E293B</color>
+    <color name="secondary_text">#475569</color>
+</resources>
