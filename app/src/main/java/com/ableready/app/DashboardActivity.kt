@@ -42,6 +42,9 @@ class DashboardActivity : AppCompatActivity() {
         binding.btnOpenContacts.setOnClickListener {
             startActivity(Intent(this, EmergencyContactsActivity::class.java))
         }
+        binding.btnOpenMedical.setOnClickListener {
+            startActivity(Intent(this, MedicalDetailsActivity::class.java))
+        }
     }
 
     override fun onResume() {
