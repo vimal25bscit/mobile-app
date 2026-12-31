@@ -69,6 +69,11 @@ AbleReady is an Android application built in Kotlin for inclusive disaster manag
 - Added `SuppliesChecklistActivity` (`activity_supplies_checklist.xml`) with interactive supply checkboxes, live progress bar, `SharedPreferences` persistence, and reset support.
 - Linked `SuppliesChecklistActivity` from `DashboardActivity`.
 
+### Prompt 17 — Disability Safety Guidance
+- Added `DisabilitySafetyProvider` with tailored emergency guidance for Mobility, Deaf/Hard of Hearing, Blind/Low Vision, Cognitive/Sensory, and Power-Dependent Medical needs.
+- Added `DisabilitySafetyActivity` (`activity_disability_safety.xml`) and linked it from `DashboardActivity`.
+
+
 
 
 
