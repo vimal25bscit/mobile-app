@@ -25,3 +25,8 @@ AbleReady is an Android application built in Kotlin for inclusive disaster manag
 - Added `AccessibilityAssessmentActivity` (`activity_accessibility_assessment.xml`) with checkboxes for mobility, hearing, vision, power-dependent medical devices, and critical daily medication.
 - Added preferred emergency communication method and additional support notes, persisted locally via `SharedPreferences`.
 
+### Prompt 6 — Personal Emergency Plan Generator
+- Added `EmergencyPlanGenerator` to build a tailored emergency action checklist from profile and accessibility assessment answers.
+- Added `EmergencyPlanActivity` (`activity_emergency_plan.xml`) and wired navigation from `AccessibilityAssessmentActivity`.
+
+
