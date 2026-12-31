@@ -108,4 +108,9 @@
     <string name="open_safety_tips">Disaster Safety Tips</string>
     <string name="safety_tips_title">Disaster Safety Tips</string>
     <string name="safety_tips_subtitle">Quick before, during, and after safety tips</string>
+    <string name="open_quiz">Disaster Awareness Quiz</string>
+    <string name="quiz_title">Disaster Awareness Quiz</string>
+    <string name="quiz_subtitle">Test your emergency preparedness knowledge</string>
+    <string name="quiz_next">Next Question</string>
+    <string name="quiz_restart">Restart Quiz</string>
 </resources>
