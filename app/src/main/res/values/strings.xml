@@ -79,4 +79,11 @@
     <string name="doctor_contact_hint">Primary Doctor Name &amp; Phone</string>
     <string name="save_medical">Save Medical Details</string>
     <string name="medical_saved">Medical details saved</string>
+    <string name="open_medicines">Medicine List &amp; Expiry Tracker</string>
+    <string name="medicines_title">Medicine List</string>
+    <string name="medicines_subtitle">Track your emergency medications and expiry dates</string>
+    <string name="medicine_name_hint">Medicine Name</string>
+    <string name="medicine_dosage_hint">Dosage (e.g. 500mg, 1 tablet)</string>
+    <string name="medicine_expiry_hint">Expiry Date (YYYY-MM-DD)</string>
+    <string name="add_medicine">Add Medicine</string>
 </resources>
