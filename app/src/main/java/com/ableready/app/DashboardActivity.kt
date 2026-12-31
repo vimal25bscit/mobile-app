@@ -51,6 +51,9 @@ class DashboardActivity : AppCompatActivity() {
         binding.btnOpenSupplies.setOnClickListener {
             startActivity(Intent(this, SuppliesChecklistActivity::class.java))
         }
+        binding.btnOpenDisabilitySafety.setOnClickListener {
+            startActivity(Intent(this, DisabilitySafetyActivity::class.java))
+        }
     }
 
     override fun onResume() {
