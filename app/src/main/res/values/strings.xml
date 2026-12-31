@@ -4,4 +4,18 @@
     <string name="welcome_subtitle">Inclusive Disaster Management &amp; Emergency Preparedness</string>
     <string name="get_started">Get Started</string>
     <string name="logo_description">AbleReady application logo</string>
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to access your emergency plan</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="no_account_prompt">Don\'t have an account? Register</string>
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Join AbleReady for inclusive disaster preparedness</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="register_button">Register</string>
+    <string name="have_account_prompt">Already have an account? Login</string>
+    <string name="fill_all_fields">Please fill in all fields</string>
+    <string name="login_success">Login successful</string>
+    <string name="register_success">Registration successful</string>
 </resources>
