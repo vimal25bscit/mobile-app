@@ -1,0 +1,22 @@
+# AbleReady — Inclusive Disaster Management App
+
+AbleReady is an Android application built in Kotlin for inclusive disaster management and emergency preparedness.
+
+## Progress Log
+
+### Prompt 1 — Project Setup
+- Initialized the `AbleReady` Android Gradle project (`com.ableready.app`, `minSdk 24`, `targetSdk 34`).
+- Configured Material 3 theme, color palette, and initial `MainActivity`.
+
+### Prompt 2 — Welcome Screen
+- Added the `AbleReady` vector shield logo (`ic_ableready_logo.xml`).
+- Designed the welcome screen with the app logo, title, subtitle, and **Get Started** button.
+
+### Prompt 3 — Login & Registration
+- Added `LoginActivity` (`activity_login.xml`) with email/password inputs and validation.
+- Added `RegisterActivity` (`activity_register.xml`) with full name, email, and password inputs.
+- Wired navigation from Welcome → Login → Register.
+
+### Prompt 4 — User Profile
+- Added `ProfileActivity` (`activity_profile.xml`) with personal and medical details (Full Name, Phone Number, Blood Group, Home Address, Accessibility / Medical Notes).
+- Persisted profile data locally using `SharedPreferences`.
